@@ -16,3 +16,10 @@ To start thinking about tensors, a good starting place are vectors. Vectors have
 
 I noticed that to actually get to the point where we can train and neural networks in tensorflow or Keras the data needs to be inspected and the real world meaning of the features we are inspecting needs to be understood to make sense of predictions from ANNs.
 
+## Day 4:
+
+o	Traditionally, smaller-grid processes such as cloud cover are approximated with parameterizations in our current climate modeling systems. However, imperfections in these parameterizations, especially for clouds, have impeded progress toward more accurate climate predictions for decades. Deep learning can be applied here to accurately predict outcomes despite of cloud cover from local weather grids to improve climate models. Accurate climate models create a considerable impact on the agricultural industry, coastal communities etc.
+o	Deep learning here makes sense because of the vast amounts of areas and different variables that govern the mean surface patterns. These characteristics create vast amount of raw data, which for deep learning models can be used to optimize the performance of the models.
+o	Dataset to be used- https://portal.nccs.nasa.gov/cloudlibrary/
+	includes 12 atmospheric 3-D parameters (temperature, water vapor, horizontal and vertical velocity, pressure, long-wave and short-wave radiation rates, and five different cloud species, cloud water, rain, cloud ice, snow and graupel, and not limited) and various 2-D parameters (surface rain rate, skin temperature, near-surface wind speed, land characteristics, elevation)
+
