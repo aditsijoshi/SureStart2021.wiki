@@ -1,0 +1,8 @@
+
+1. How do you think Machine Learning or AI concepts were utilized in the design of this game?
+
+As I played this [game](https://www.survivalofthebestfit.com/) I was initially asked to hire people manually, but was given a time limit, which forced me to go hire people faster. This time crunch forced me to not be mindful of the factors I was considering. As this ended up being the initial training data, this affected the rest of the hiring processes. As there were a lower number of blue people in the initial round, the model was trained to accept a lower number of blue people compared to yellow. This is an example of unintended bias created by the AI and ML algorithms that were utilized. 
+
+2. 2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model.
+
+One example that we learnt about in my civics class was the COMPAS model, which is used in the state of Florida to predict if a person who has already been arrested likely to be condemned as a perpetrator again. The bias here is that there is a higher number of African Americans arrested in the past due to predisposed bias in police departments through out the state and the country. Just like a higher number of yellow people were accepted in the [game](https://www.survivalofthebestfit.com/) I played, this model was more likely to wrongly suggest people of color to be perpetrators again. 
