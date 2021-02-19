@@ -1,0 +1,3 @@
+To start thinking about tensors, a good starting place are vectors. Vectors have a magnitude and a direction. Tensors are mathematical representation that has a magnitude and multiple directions. In machine learning tensors can be like characterized as multi dimensional arrays. Ranks are assigned to tensors and can be used to differentiate scalars, vectors and tensors. In ML data is usually very complicated and requires the multi dimensionality that tensors provide.
+
+I noticed that to actually get to the point where we can train and neural networks in tensorflow or Keras the data needs to be inspected and the real world meaning of the features we are inspecting needs to be understood to make sense of predictions from ANNs.
