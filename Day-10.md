@@ -1,7 +1,5 @@
 ## CNNs-
-	* 
-***
-Convolutional neural networks are neural networks for image recognition and computer vision
+	* Convolutional neural networks are neural networks for image recognition and computer vision
 	* The two main layers in a CNN include the convolutional layer, in which the image is broken up 
           into features by analyzing a few pixels at a time. The second layer is where the output of the 
           first layer is convoluted or is pooled and it and then the predictions on the best label is made 
@@ -13,6 +11,7 @@ Convolutional neural networks are neural networks for image recognition and comp
                  make up the image as a whole. 
 		> The convolutional layer is the filter that passes over the image scanning of few pixels at the time at a time
 		> The pooling or downsampling layer is where the scanned  layer is reduced or compressed to enable easier processing.
-		> The fully connected input layer is where all the previous layers are taken and their flattened into a single vector that is passed to the next stage.
+		> The fully connected input layer is where all the previous layers are taken and their flattened into a single vector 
+                   that is passed to the next stage.
 		> The first fully connected layer applies weights to the input from the flattened layer.
 		
