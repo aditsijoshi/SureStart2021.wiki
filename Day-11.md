@@ -1,0 +1,2 @@
+
+Today I used the information I learnt from Day 9 about CNNs to classify handwritten digits. As I followed the guide to load, shape and train the model, I noticed that towards the end there was an emphasis on actually analyzing the efficiency of the model. When I noticed the k-fold function from sklearn I looked into the cross validation technique and splitting the data, or folding it, in different ways to get the training and testing data is benefinicial, as this type of a model will be less bias based on the data used for training or testing.
