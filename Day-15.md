@@ -1,1 +1,2 @@
 Ethics of AI- 
+Today I trained a model using CNNs to classify for two genders with an accuracy of 88% . On the technical side, I gained more experience with cleaning and preparing data, eliminating necessary data points (under 18 years of age and null values). I ran into an issue when normalizing the data for training and testing and referring to reference notebook was helpful. But this also made me think about excluding non-traditional genders, as well as inspecting the kind of images are used for training the model, if they include different races etc. 
